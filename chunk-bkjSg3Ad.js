@@ -1,0 +1,1 @@
+import{n as __esmMin}from"./rolldown-runtime-BoHGiXSq.js";function t(e){return{[r.customerId]:e}}function s(e){return{[r.assignedTo]:e}}var r;var init_chunk_MQFFE356=__esmMin((()=>{r={statusId:`status`,priorityId:`priority`,typeId:`type`,assignedTo:`agent`,customerId:`customer`,q:`q`}}));export{t as i,r as n,s as r,init_chunk_MQFFE356 as t};

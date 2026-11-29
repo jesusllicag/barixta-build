@@ -1,0 +1,30 @@
+/* barixta — marca */
+:root {
+  --bx-espresso: #6f4e37;
+  --bx-espresso-dark: #2b1e17;
+  --bx-caramel: #c8813a;
+  --bx-crema: #f1ebe4;
+  --bx-body-bg: #f8f5f1;
+  --bx-border: #e6ddd3;
+}
+
+/* Logo base: escala por altura, mantiene proporción */
+.bx-logo { display: inline-block; height: var(--bx-logo-h, 40px); width: auto; vertical-align: middle; }
+.bx-logo--sm { --bx-logo-h: 24px; }
+.bx-logo--md { --bx-logo-h: 40px; }
+.bx-logo--lg { --bx-logo-h: 64px; }
+.bx-logo--xl { --bx-logo-h: 120px; }
+
+/* Área de respeto: 1/4 de la altura del isotipo */
+.bx-logo-safe { display: inline-flex; padding: calc(var(--bx-logo-h, 40px) * .25); }
+
+/* Tamaños mínimos */
+.bx-logo[src*="logo-horizontal"] { min-height: 20px; }
+.bx-logo[src*="isotipo"] { min-height: 16px; }
+
+/* Bootstrap: navbar-brand */
+.navbar-brand .bx-logo { --bx-logo-h: 32px; }
+
+/* Superficies sugeridas */
+.bx-surface-light { background: var(--bx-body-bg); }
+.bx-surface-dark { background: var(--bx-espresso-dark); }

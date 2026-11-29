@@ -1,0 +1,1 @@
+import{n as __esmMin}from"./rolldown-runtime-BoHGiXSq.js";var e,c;var init_chunk_ONX23NZH=__esmMin((()=>{e=t=>t?`Activo`:`Inactivo`;c=t=>t?`text-bg-success`:`text-bg-secondary`}));export{e as n,init_chunk_ONX23NZH as r,c as t};

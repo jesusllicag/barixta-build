@@ -1,0 +1,1 @@
+import{n as __esmMin}from"./rolldown-runtime-BoHGiXSq.js";function o(t){return{[e.customerId]:t}}var e;var init_chunk_BZXU5CS7=__esmMin((()=>{e={customerId:`customer`}}));export{init_chunk_BZXU5CS7 as n,o as r,e as t};

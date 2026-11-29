@@ -1,0 +1,1 @@
+import{n as __esmMin}from"./rolldown-runtime-BoHGiXSq.js";function t(){let e=new Date;return new Date(e.getTime()-e.getTimezoneOffset()*6e4).toISOString().slice(0,10)}var init_chunk_S3ZBFNHR=__esmMin((()=>{}));export{t as n,init_chunk_S3ZBFNHR as t};

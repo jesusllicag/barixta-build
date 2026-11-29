@@ -1,0 +1,1 @@
+import{n as __esmMin}from"./rolldown-runtime-BoHGiXSq.js";function o(e,l,n){return e.map(t=>({value:l(t),label:n(t)}))}var init_chunk_6Z7JCXN2=__esmMin((()=>{}));export{o as n,init_chunk_6Z7JCXN2 as t};
